@@ -165,3 +165,10 @@ Public repository: https://github.com/ahmetezr/sen0415-final-project
 The submitted ZIP was also extracted into a separate folder and checked with a
 fresh `npm ci` followed by `npm run build`. All three plugins built successfully
 without relying on the development folder's installed packages (7 December 2026).
+
+## YouTube bonus
+
+Public demo: https://youtu.be/L37fJMF8Poo
+
+Published on 7 December 2026. The same 66-second video is included in
+`evidence/demo.mp4`, so the demonstration is also available offline.
