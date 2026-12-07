@@ -1,0 +1,18 @@
+
+> ahmetezer-welcome-panel@1.1.0 build
+> npm run typecheck && rollup -c && node scripts/copy-assets.mjs
+
+
+> ahmetezer-welcome-panel@1.1.0 typecheck
+> tsc --noEmit
+
+
+src/module.tsx → dist/ahmetezer-welcome-panel/module.js...
+created dist/ahmetezer-welcome-panel/module.js in 3.6s
+
+src/forecast/module.tsx → dist/ahmetezer-forecast-panel/module.js...
+created dist/ahmetezer-forecast-panel/module.js in 4.2s
+
+src/datasource/module.tsx → dist/ahmetezer-study-datasource/module.js...
+created dist/ahmetezer-study-datasource/module.js in 2.5s
+Three plugin packages copied to dist.

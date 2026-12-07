@@ -1,0 +1,10 @@
+{
+  "uid": "ahmet-final-project", "title": "Ahmet EZER - Study Monitor", "schemaVersion": 41, "version": 2,
+  "editable": true, "tags": ["SEN0415", "demo"], "timezone": "browser", "time": {"from": "now-6h", "to": "now"},
+  "panels": [
+    {"id": 1, "type": "ahmetezer-welcome-panel", "title": "Study scores — REST query", "gridPos": {"x": 0, "y": 0, "w": 14, "h": 13}, "datasource": {"type":"ahmetezer-study-datasource","uid":"study-api"}, "options": {"heading":"Study session monitor","color":"#73BF69"}, "targets": [{"refId":"A","course":"SEN0415","limit":30,"live":false},{"refId":"B","course":"COM0402","limit":30,"live":false}]},
+    {"id": 2, "type": "ahmetezer-forecast-panel", "title": "Experimental forecast — query data", "gridPos": {"x": 14, "y": 0, "w": 10, "h": 13}, "datasource": {"type":"ahmetezer-study-datasource","uid":"study-api"}, "options": {}, "targets": [{"refId":"A","course":"SEN0415","limit":60,"live":false}]},
+    {"id": 3, "type": "ahmetezer-welcome-panel", "title": "Live study score — WebSocket", "gridPos": {"x": 0, "y": 13, "w": 14, "h": 13}, "datasource": {"type":"ahmetezer-study-datasource","uid":"study-api"}, "options": {"heading":"Live demo · updates every 2 seconds","color":"#8AB8FF"}, "targets": [{"refId":"A","course":"COM0402","limit":30,"live":true}]},
+    {"id": 4, "type": "ahmetezer-welcome-panel", "title": "Existing data source — Grafana TestData", "gridPos": {"x": 14, "y": 13, "w": 10, "h": 13}, "datasource": {"type":"grafana-testdata-datasource","uid":"testdata"}, "options": {"heading":"Grafana sample data","color":"#FFB357"}, "targets": [{"refId":"A","scenarioId":"random_walk","seriesCount":1}]}
+  ]
+}

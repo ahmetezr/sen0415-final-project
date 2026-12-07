@@ -1,0 +1,28 @@
+services:
+  grafana:
+    image: grafana/grafana:12.3.0
+    ports:
+      - "127.0.0.1:3101:3000"
+    environment:
+      GF_PLUGINS_ALLOW_LOADING_UNSIGNED_PLUGINS: ahmetezer-welcome-panel,ahmetezer-forecast-panel,ahmetezer-study-datasource
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: local-demo-only
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+    volumes:
+      - ./dist/ahmetezer-welcome-panel:/var/lib/grafana/plugins/ahmetezer-welcome-panel:ro
+      - ./dist/ahmetezer-forecast-panel:/var/lib/grafana/plugins/ahmetezer-forecast-panel:ro
+      - ./dist/ahmetezer-study-datasource:/var/lib/grafana/plugins/ahmetezer-study-datasource:ro
+      - ./provisioning:/etc/grafana/provisioning:ro
+      - ./dashboards:/var/lib/grafana/dashboards:ro
+      - grafana-data:/var/lib/grafana
+    depends_on:
+      - api
+  api:
+    build: ./api
+    ports:
+      - "127.0.0.1:3102:3102"
+    environment:
+      UI_ORIGIN: http://localhost:3101
+volumes:
+  grafana-data:

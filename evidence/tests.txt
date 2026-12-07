@@ -1,0 +1,31 @@
+
+> ahmetezer-welcome-panel@1.1.0 test
+> node --experimental-strip-types --test tests/*.test.mjs
+
+▶ REST validation, filtering, CORS and WebSocket updates
+  ✔ health identifies demo data (30.7554ms)
+  ✔ course and limit are applied (7.8934ms)
+  ✔ out of range yields empty data (4.9016ms)
+  ✔ invalid queries and unknown routes fail (8.9124ms)
+  ✔ foreign browser origins are refused (1.9333ms)
+  ✔ WebSocket delivers newer values without HTTP polling (1936.9477ms)
+✔ REST validation, filtering, CORS and WebSocket updates (2012.7816ms)
+✔ empty statistics and insufficient training data (2.4249ms)
+✔ summary handles negative and zero values (1.3571ms)
+✔ least squares learns slope and intercept (0.3014ms)
+✔ walk-forward linear forecast beats last-value baseline (0.2256ms)
+✔ constant data ties baseline without NaN (0.2996ms)
+✔ identical timestamps cannot train a trend (0.1454ms)
+✔ model does not modify input (2.0725ms)
+✔ validation sorts new rows without changing input (0.2433ms)
+✔ invalid API payloads fail explicitly (0.4699ms)
+✔ Grafana adapter ignores nulls, strings and non-finite numbers (0.4215ms)
+✔ Grafana adapter supports multiple fields and frames (0.181ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2188.0833

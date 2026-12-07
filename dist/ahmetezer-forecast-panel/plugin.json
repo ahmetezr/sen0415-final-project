@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grafana/grafana/main/docs/sources/developers/plugins/plugin.schema.json",
+  "id": "ahmetezer-forecast-panel",
+  "type": "panel",
+  "name": "Ahmet Study Forecast",
+  "skipDataQuery": false,
+  "info": {
+    "description": "Client-side linear regression with walk-forward baseline comparison.",
+    "author": {
+      "name": "Ahmet EZER"
+    },
+    "keywords": [
+      "panel",
+      "welcome"
+    ],
+    "logos": {
+      "small": "img/logo.svg",
+      "large": "img/logo.svg"
+    },
+    "links": [],
+    "screenshots": [],
+    "version": "1.1.0",
+    "updated": "2026-12-06"
+  },
+  "dependencies": {
+    "grafanaDependency": ">=12.3.0",
+    "plugins": []
+  }
+}

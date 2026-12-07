@@ -1,0 +1,13 @@
+apiVersion: 1
+datasources:
+  - name: Ahmet Study API
+    type: ahmetezer-study-datasource
+    uid: study-api
+    access: proxy
+    isDefault: true
+    jsonData:
+      apiUrl: http://localhost:3102
+  - name: Grafana TestData
+    type: grafana-testdata-datasource
+    uid: testdata
+    access: proxy
