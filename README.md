@@ -161,3 +161,7 @@ the feature choices and limitations are documented here.
 ## GitHub bonus
 
 Public repository: https://github.com/ahmetezr/sen0415-final-project
+
+The submitted ZIP was also extracted into a separate folder and checked with a
+fresh `npm ci` followed by `npm run build`. All three plugins built successfully
+without relying on the development folder's installed packages (7 December 2026).
